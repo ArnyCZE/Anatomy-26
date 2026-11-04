@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anatomie – svaly (2D)</title>
+<meta name="description" content="Interaktivní atlas a kvíz svalů a kostí lidského těla – česky i latinsky.">
+<meta name="theme-color" content="#14161c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c5505a'/%3E%3Cpath d='M20 18c0-4 4-6 6-3l12 22c2 3 6 1 6 5s-4 6-6 3L26 23c-2-3-6-1-6-5z' fill='%23f3e8cf'/%3E%3Ccircle cx='21' cy='17' r='5' fill='%23f3e8cf'/%3E%3Ccircle cx='43' cy='45' r='5' fill='%23f3e8cf'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" style="color:inherit;text-decoration:none">‹ 3D kosti</a>
+  <div class="seg" id="viewSeg"><button data-v="front" class="on">Zepředu</button><button data-v="back">Zezadu</button></div>
+  <div class="seg" id="layerSeg"><button data-l="k" class="on">Kosti</button><button data-l="s">Svaly</button></div>
+</header>
+
+<main id="stage">
+  <svg id="body" viewBox="0 0 400 1000" preserveAspectRatio="xMidYMid meet" aria-label="Lidské tělo"><g id="zoom"></g></svg>
+  <div class="floatbtns">
+    <button id="btnList" title="Seznam">☰</button>
+    <button id="btnZin" title="Přiblížit">＋</button>
+    <button id="btnZout" title="Oddálit">－</button>
+    <button id="btnCenter" title="Vycentrovat">⤢</button>
+  </div>
+</main>
+
+<section id="panel">
+  <nav class="tabs" id="modeTabs">
+    <button data-m="browse" class="on">Prohlížet</button>
+    <button data-m="find">Najdi</button>
+    <button data-m="name">Pojmenuj</button>
+    <button data-m="type">Napiš</button>
+    <button id="btnSettings" class="gear" title="Nastavení">⚙</button>
+  </nav>
+  <div id="panelBody"></div>
+</section>
+
+<div id="sheet" class="sheet hidden"><div class="sheet-card" id="sheetCard"></div></div>
+
+<script src="data.js?v=2"></script>
+<script src="app.js?v=2"></script>
+<script>document.querySelector('#layerSeg [data-l="s"]').click();</script>
+</body>
+</html>

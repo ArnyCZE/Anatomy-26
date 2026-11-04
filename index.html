@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anatomie 3D – kosti</title>
+<meta name="description" content="3D kostra člověka – prohlížení a zkoušení kostí česky i latinsky.">
+<meta name="theme-color" content="#0b1016">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1016'/%3E%3Cpath d='M20 18c0-4 4-6 6-3l12 22c2 3 6 1 6 5s-4 6-6 3L26 23c-2-3-6-1-6-5z' fill='%23ecdec2'/%3E%3Ccircle cx='21' cy='17' r='5' fill='%23ecdec2'/%3E%3Ccircle cx='43' cy='45' r='5' fill='%23ecdec2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style3d.css?v=1">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">🦴 Anatomie <span>3D</span></div>
+  <a class="toplink" href="svaly.html">Svaly (2D) ›</a>
+</header>
+<nav class="chips" id="chips">
+  <button data-r="all" class="on">Celé tělo</button>
+  <button data-r="hlava">Hlava</button>
+  <button data-r="trup">Trup</button>
+  <button data-r="hk">Paže</button>
+  <button data-r="ruka">Ruka</button>
+  <button data-r="dk">Pánev a noha</button>
+  <button data-r="noha">Chodidlo</button>
+</nav>
+
+<main id="stage">
+  <div class="floatbtns">
+    <button id="btnView" title="Otočit pohled">Zepředu</button>
+    <button id="btnHide" title="Skrýt vybranou kost" hidden>Skrýt</button>
+    <button id="btnUnhide" title="Ukázat skryté" hidden>Ukázat vše</button>
+    <button id="btnCenter" title="Vycentrovat">⤢</button>
+  </div>
+  <div id="loading"><div class="ld-box"><div>Načítám 3D kostru…</div><div class="bar"><i id="ldBar"></i></div><div class="small" id="ldTxt">0 %</div></div></div>
+</main>
+
+<section id="panel">
+  <nav class="tabs" id="modeTabs">
+    <button data-m="browse" class="on">Prohlížet</button>
+    <button data-m="find">Najdi</button>
+    <button data-m="name">Pojmenuj</button>
+    <button data-m="type">Napiš</button>
+    <button id="btnSettings" class="gear" title="Nastavení">⚙</button>
+  </nav>
+  <div id="panelBody"><p class="hint">Načítám…</p></div>
+</section>
+
+<div id="sheet" class="sheet hidden"><div class="sheet-card" id="sheetCard"></div></div>
+
+<script src="bones.js?v=1"></script>
+<script type="module" src="app3d.js?v=1"></script>
+</body>
+</html>
