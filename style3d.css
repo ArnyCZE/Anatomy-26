@@ -82,3 +82,7 @@ button { font: inherit; color: inherit; }
 .credit { font-size: 12px; color: var(--muted); margin-top: 16px; line-height: 1.5; }
 .credit a { color: var(--muted); }
 .diag { font: 12px/1.45 ui-monospace, Menlo, monospace; color: var(--muted); white-space: pre-wrap; word-break: break-word; max-height: 40dvh; overflow: auto; background: var(--bg); padding: 8px; border-radius: 8px; }
+
+.hseg { flex-wrap: nowrap; }
+.hseg button { padding: 6px 10px; font-size: 13.5px; }
+.hseg button.on { background: var(--bone); color: #1b1610; box-shadow: none; }

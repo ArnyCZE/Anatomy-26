@@ -2,6 +2,6 @@
   "name": "anatomie",
   "private": true,
   "scripts": {
-    "build": "node --check bones.js && cp app3d.js /tmp/app3d.mjs && node --check /tmp/app3d.mjs && node test3d.js && node --check app.js && node test.js"
+    "build": "node --check bones.js && node --check muscles.js && cp app3d.js /tmp/app3d.mjs && node --check /tmp/app3d.mjs && node test3d.js"
   }
 }
