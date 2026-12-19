@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#16181c">
+<title>XR18 Pult – náhled</title>
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="conn" class="conn"><span class="dot"></span><span id="connText">Připojuji…</span></button>
+  <div id="stepBox">
+    <button id="prev" class="btn arrow" aria-label="Předchozí">&#9664;</button>
+    <button id="stepName" class="stepname"><span id="stepTitle">Program</span><small id="stepSub">klepni pro seznam</small></button>
+    <button id="next" class="btn next">DALŠÍ &#9654;</button>
+  </div>
+  <div class="topbtns">
+    <button id="btnDozvuk" class="btn tog">DOZVUK</button>
+    <button id="btnFb" class="btn fbstat"><span class="dot"></span>PÍSKÁNÍ</button>
+    <button id="btnPiska" class="btn panic">PÍSKÁ!<small>ztlumit mikrofony</small></button>
+  </div>
+</header>
+<section id="detail"></section>
+<section id="strips"></section>
+<div id="fbBar"></div>
+<div id="overlay" hidden></div>
+<div id="toast" hidden></div>
+<div id="offline" hidden><div><b>Spojení s notebookem přerušeno</b><span>Připojuji znovu…</span></div></div>
+<script src="demo-ws.js"></script>
+<script src="app.js"></script>
+<script>document.getElementById('overlay').addEventListener('click', function (e) { if (e.target.id === 'overlay') closeOverlay(); });</script>
+</body>
+</html>
